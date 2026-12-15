@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rescate Animal | Design System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Encabezado principal -->
+    <header class="encabezado">
+        <h1>🐾 Rescate Animal</h1>
+        <p>Sistema de Control de Rescates y Adopciones Animales</p>
+        <span>UI Kit - Design System V1.0</span>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- Componente de botones -->
+        <section class="seccion">
+            <h2>01. Botones</h2>
+            <p>Botones reutilizables para las acciones del sistema.</p>
+
+            <div class="grupo-componentes">
+                <button class="btn btn-primario">Registrar rescate</button>
+                <button class="btn btn-secundario">Consultar casos</button>
+                <button class="btn btn-peligro">Eliminar registro</button>
+            </div>
+        </section>
+
+        <!-- Componente de formularios -->
+        <section class="seccion">
+            <h2>02. Formularios</h2>
+            <p>Campos para registrar la información de los animales.</p>
+
+            <form class="formulario">
+
+                <div class="campo">
+                    <label for="nombre">Nombre del animal</label>
+                    <input type="text" id="nombre"
+                           placeholder="Ejemplo: Max">
+                </div>
+
+                <div class="campo">
+                    <label for="tipo">Tipo de animal</label>
+                    <select id="tipo">
+                        <option value="">Seleccione una opción</option>
+                        <option value="perro">Perro</option>
+                        <option value="gato">Gato</option>
+                        <option value="silvestre">Fauna silvestre</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="ubicacion">Ubicación del rescate</label>
+                    <input type="text" id="ubicacion"
+                           placeholder="Ingrese la ubicación">
+                </div>
+
+                <div class="campo">
+                    <label for="urgencia">Nivel de urgencia</label>
+                    <select id="urgencia">
+                        <option value="">Seleccione la urgencia</option>
+                        <option value="alta">Alta</option>
+                        <option value="media">Media</option>
+                        <option value="baja">Baja</option>
+                    </select>
+                </div>
+
+                <button type="button" class="btn btn-primario">
+                    Registrar animal
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Componente de tarjetas -->
+        <section class="seccion">
+            <h2>03. Tarjetas de animales</h2>
+            <p>Componentes para visualizar los casos registrados.</p>
+
+            <div class="contenedor-tarjetas">
+
+                <article class="tarjeta">
+                    <div class="imagen-animal">🐶</div>
+
+                    <div class="contenido-tarjeta">
+                        <span class="badge badge-alta">Urgencia alta</span>
+                        <h3>Max</h3>
+                        <p><strong>Tipo:</strong> Perro</p>
+                        <p><strong>Edad:</strong> 2 años</p>
+                        <p><strong>Estado:</strong> En tratamiento</p>
+
+                        <button class="btn btn-primario btn-completo">
+                            Ver información
+                        </button>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="imagen-animal">🐱</div>
+
+                    <div class="contenido-tarjeta">
+                        <span class="badge badge-media">Urgencia media</span>
+                        <h3>Luna</h3>
+                        <p><strong>Tipo:</strong> Gato</p>
+                        <p><strong>Edad:</strong> 1 año</p>
+                        <p><strong>Estado:</strong> Rescatado</p>
+
+                        <button class="btn btn-primario btn-completo">
+                            Ver información
+                        </button>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="imagen-animal">🐕</div>
+
+                    <div class="contenido-tarjeta">
+                        <span class="badge badge-baja">Urgencia baja</span>
+                        <h3>Rocky</h3>
+                        <p><strong>Tipo:</strong> Perro</p>
+                        <p><strong>Edad:</strong> 3 años</p>
+                        <p><strong>Estado:</strong> En adopción</p>
+
+                        <button class="btn btn-primario btn-completo">
+                            Ver información
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Componente de alertas -->
+        <section class="seccion">
+            <h2>04. Alertas y estados</h2>
+            <p>Etiquetas visuales para identificar prioridades y estados.</p>
+
+            <div class="grupo-componentes">
+                <span class="badge badge-alta">Alta</span>
+                <span class="badge badge-media">Media</span>
+                <span class="badge badge-baja">Baja</span>
+                <span class="badge badge-exito">Rescatado</span>
+                <span class="badge badge-media">En tratamiento</span>
+                <span class="badge badge-adopcion">En adopción</span>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+        <p>Sistema de Control de Rescates y Adopciones Animales</p>
+        <p>Actividad #5 - Desarrollo de una Librería de Componentes UI</p>
+        <p>Desarrollado con HTML5 y CSS3 puro</p>
+    </footer>
+
+</body>
+</html>
