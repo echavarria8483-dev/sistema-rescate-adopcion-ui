@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportar | Rescate Animal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app-body">
+
+    <header class="app-header">
+        <div class="app-logo">
+            Rescate Animal
+        </div>
+
+        <nav class="app-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="reportar.html" class="activo">Reportar</a>
+            <a href="rescates.html">Rescates</a>
+            <a href="index.html">UI Kit</a>
+        </nav>
+    </header>
+
+    <main class="app-container">
+
+        <section class="app-bienvenida">
+            <div>
+                <h1>Reportar un animal</h1>
+                <p>Registra la información de un animal que necesita ayuda.</p>
+            </div>
+        </section>
+
+        <section class="app-formulario">
+
+            <h2>Información del rescate</h2>
+            <p>Completa los siguientes campos.</p>
+
+            <form id="form-reporte">
+
+                <div class="app-form-grid">
+
+                    <div class="app-campo">
+                        <label for="nombre">Nombre del reportante</label>
+                        <input type="text" id="nombre" name="nombre"
+                               class="campo" placeholder="Nombres y apellidos"
+                               required>
+                    </div>
+
+                    <div class="app-campo">
+                        <label for="telefono">Teléfono de contacto</label>
+                        <input type="tel" id="telefono" name="telefono"
+                               class="campo" placeholder="0999999999"
+                               required>
+                    </div>
+
+                    <div class="app-campo">
+                        <label for="animal">Tipo de animal</label>
+                        <select id="animal" name="animal" class="campo" required>
+                            <option value="">Seleccione una opción</option>
+                            <option value="perro">Perro</option>
+                            <option value="gato">Gato</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="app-campo">
+                        <label for="urgencia">Nivel de urgencia</label>
+                        <select id="urgencia" name="urgencia" class="campo" required>
+                            <option value="">Seleccione una opción</option>
+                            <option value="alta">Alta</option>
+                            <option value="media">Media</option>
+                            <option value="baja">Baja</option>
+                        </select>
+                    </div>
+
+                    <div class="app-campo app-campo-completo">
+                        <label for="ubicacion">Ubicación del animal</label>
+                        <input type="text" id="ubicacion" name="ubicacion"
+                               class="campo" placeholder="Dirección o referencia"
+                               required>
+                    </div>
+
+                    <div class="app-campo app-campo-completo">
+                        <label for="descripcion">Descripción del caso</label>
+                        <textarea id="descripcion" name="descripcion"
+                                  class="campo" rows="5"
+                                  placeholder="Describe el estado del animal..."
+                                  required></textarea>
+                    </div>
+
+                    <div class="app-campo app-campo-completo">
+                        <label for="fotografia">Fotografía del animal (opcional)</label>
+                        <input type="file" id="fotografia" name="fotografia"
+                               class="campo" accept="image/*">
+                    </div>
+
+                </div>
+
+                <div class="app-acciones">
+                    <button type="submit" class="btn btn-primario">
+                        Enviar reporte
+                    </button>
+
+                    <button type="reset" class="btn btn-secundario">
+                        Limpiar formulario
+                    </button>
+
+                    <a href="dashboard.html" class="btn btn-peligro">
+                        Cancelar
+                    </a>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="app-footer">
+        <p>Sistema de Control de Rescates y Adopciones Animales</p>
+        <p>Universidad Técnica de Manabí</p>
+    </footer>
+
+    <script>
+        document.getElementById("form-reporte")
+            .addEventListener("submit", function(evento) {
+                evento.preventDefault();
+                alert("Validación correcta. Este formulario es una demostración.");
+            });
+    </script>
+
+</body>
+</html>

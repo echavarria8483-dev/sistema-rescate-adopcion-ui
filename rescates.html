@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rescates | Rescate Animal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app-body">
+
+    <header class="app-header">
+        <div class="app-logo">
+            Rescate Animal
+        </div>
+
+        <nav class="app-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="reportar.html">Reportar</a>
+            <a href="rescates.html" class="activo">Rescates</a>
+            <a href="index.html">UI Kit</a>
+        </nav>
+    </header>
+
+    <main class="app-container">
+
+        <section class="app-bienvenida">
+            <div>
+                <h1>Rescates registrados</h1>
+                <p>Consulta y gestiona los casos de rescate animal.</p>
+            </div>
+
+            <a href="reportar.html" class="btn btn-primario">
+                + Nuevo reporte
+            </a>
+        </section>
+
+        <section class="app-filtros">
+
+            <div class="app-campo">
+                <label for="buscar">Buscar rescate</label>
+                <input type="search" id="buscar" class="campo"
+                       placeholder="Buscar por animal o ubicación">
+            </div>
+
+            <div class="app-campo">
+                <label for="filtro">Nivel de urgencia</label>
+                <select id="filtro" class="campo">
+                    <option value="todos">Todos los niveles</option>
+                    <option value="alta">Urgencia alta</option>
+                    <option value="media">Urgencia media</option>
+                    <option value="baja">Urgencia baja</option>
+                </select>
+            </div>
+
+        </section>
+
+        <section class="app-grid" id="lista-rescates">
+
+            <article class="tarjeta app-caso" data-urgencia="alta">
+                <div class="contenido-tarjeta">
+                    <span class="badge badge-alta">Urgencia alta</span>
+                    <h3>Perro abandonado</h3>
+                    <p>Código: RES-001</p>
+                    <p>Ubicación: Centro de la ciudad.</p>
+                    <p>Animal encontrado en condiciones de abandono.</p>
+                    <p><strong>Estado:</strong> Pendiente</p>
+                    <button class="btn btn-primario"
+                            onclick="alert('Caso RES-001: Pendiente de atención')">
+                        Ver detalles
+                    </button>
+                </div>
+            </article>
+
+            <article class="tarjeta app-caso" data-urgencia="media">
+                <div class="contenido-tarjeta">
+                    <span class="badge badge-media">Urgencia media</span>
+                    <h3>Gato extraviado</h3>
+                    <p>Código: RES-002</p>
+                    <p>Ubicación: Parque central.</p>
+                    <p>Felino encontrado sin identificación.</p>
+                    <p><strong>Estado:</strong> En proceso</p>
+                    <button class="btn btn-primario"
+                            onclick="alert('Caso RES-002: En proceso de rescate')">
+                        Ver detalles
+                    </button>
+                </div>
+            </article>
+
+            <article class="tarjeta app-caso" data-urgencia="baja">
+                <div class="contenido-tarjeta">
+                    <span class="badge badge-baja">Urgencia baja</span>
+                    <h3>Cachorro rescatado</h3>
+                    <p>Código: RES-003</p>
+                    <p>Ubicación: Sector residencial.</p>
+                    <p>Cachorro recuperado y en buen estado.</p>
+                    <p><strong>Estado:</strong> Disponible para adopción</p>
+                    <button class="btn btn-primario"
+                            onclick="alert('Caso RES-003: Disponible para adopción')">
+                        Ver detalles
+                    </button>
+                </div>
+            </article>
+
+            <article class="tarjeta app-caso" data-urgencia="alta">
+                <div class="contenido-tarjeta">
+                    <span class="badge badge-alta">Urgencia alta</span>
+                    <h3>Perro herido</h3>
+                    <p>Código: RES-004</p>
+                    <p>Ubicación: Avenida principal.</p>
+                    <p>Animal que requiere atención veterinaria.</p>
+                    <p><strong>Estado:</strong> Pendiente</p>
+                    <button class="btn btn-primario"
+                            onclick="alert('Caso RES-004: Requiere atención veterinaria')">
+                        Ver detalles
+                    </button>
+                </div>
+            </article>
+
+            <article class="tarjeta app-caso" data-urgencia="media">
+                <div class="contenido-tarjeta">
+                    <span class="badge badge-media">Urgencia media</span>
+                    <h3>Gatitos abandonados</h3>
+                    <p>Código: RES-005</p>
+                    <p>Ubicación: Mercado municipal.</p>
+                    <p>Grupo de gatitos que necesita refugio.</p>
+                    <p><strong>Estado:</strong> En proceso</p>
+                    <button class="btn btn-primario"
+                            onclick="alert('Caso RES-005: En proceso de rescate')">
+                        Ver detalles
+                    </button>
+                </div>
+            </article>
+
+            <article class="tarjeta app-caso" data-urgencia="baja">
+                <div class="contenido-tarjeta">
+                    <span class="badge badge-baja">Urgencia baja</span>
+                    <h3>Perro recuperado</h3>
+                    <p>Código: RES-006</p>
+                    <p>Ubicación: Refugio animal.</p>
+                    <p>Animal recuperado y listo para un nuevo hogar.</p>
+                    <p><strong>Estado:</strong> Disponible para adopción</p>
+                    <button class="btn btn-primario"
+                            onclick="alert('Caso RES-006: Disponible para adopción')">
+                        Ver detalles
+                    </button>
+                </div>
+            </article>
+
+        </section>
+
+        <p id="sin-resultados" hidden>
+            No se encontraron rescates con los criterios seleccionados.
+        </p>
+
+    </main>
+
+    <footer class="app-footer">
+        <p>Sistema de Control de Rescates y Adopciones Animales</p>
+        <p>Universidad Técnica de Manabí</p>
+    </footer>
+
+    <script>
+        const buscar = document.getElementById("buscar");
+        const filtro = document.getElementById("filtro");
+        const tarjetas = document.querySelectorAll(".app-caso");
+        const mensaje = document.getElementById("sin-resultados");
+
+        function filtrarRescates() {
+            const texto = buscar.value.toLowerCase().trim();
+            const urgencia = filtro.value;
+            let visibles = 0;
+
+            tarjetas.forEach(function(tarjeta) {
+                const coincideTexto = tarjeta.textContent
+                    .toLowerCase().includes(texto);
+
+                const coincideUrgencia =
+                    urgencia === "todos" ||
+                    tarjeta.dataset.urgencia === urgencia;
+
+                const mostrar = coincideTexto && coincideUrgencia;
+
+                tarjeta.style.display = mostrar ? "" : "none";
+
+                if (mostrar) {
+                    visibles++;
+                }
+            });
+
+            mensaje.hidden = visibles !== 0;
+        }
+
+        buscar.addEventListener("input", filtrarRescates);
+        filtro.addEventListener("change", filtrarRescates);
+    </script>
+
+</body>
+</html>

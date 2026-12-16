@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Rescate Animal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app-body">
+
+    <header class="app-header">
+        <div class="app-logo">
+            Rescate Animal
+        </div>
+
+        <nav class="app-nav">
+            <a href="dashboard.html" class="activo">Dashboard</a>
+            <a href="reportar.html">Reportar</a>
+            <a href="rescates.html">Rescates</a>
+            <a href="index.html">UI Kit</a>
+        </nav>
+    </header>
+
+    <main class="app-container">
+
+        <section class="app-bienvenida">
+            <div>
+                <h1>Panel de control</h1>
+                <p>Sistema de Control de Rescates y Adopciones Animales</p>
+            </div>
+
+            <a href="reportar.html" class="btn btn-primario">
+                + Nuevo reporte
+            </a>
+        </section>
+
+        <section class="app-estadisticas">
+
+            <article class="app-estadistica">
+                <span>Rescates registrados</span>
+                <h2>24</h2>
+                <p>Total de casos registrados</p>
+            </article>
+
+            <article class="app-estadistica">
+                <span>Rescates pendientes</span>
+                <h2>8</h2>
+                <p>Casos por atender</p>
+            </article>
+
+            <article class="app-estadistica">
+                <span>Adopciones realizadas</span>
+                <h2>16</h2>
+                <p>Animales con un nuevo hogar</p>
+            </article>
+
+        </section>
+
+        <section class="app-seccion">
+
+            <h2>Rescates recientes</h2>
+
+            <div class="app-grid">
+
+                <article class="tarjeta app-caso">
+                    <div class="contenido-tarjeta">
+                        <span class="badge badge-alta">Urgencia alta</span>
+                        <h3>Perro abandonado</h3>
+                        <p>Ubicación: Centro de la ciudad.</p>
+                        <p>Estado: Pendiente de atención.</p>
+                        <a href="rescates.html" class="btn btn-primario">
+                            Ver detalles
+                        </a>
+                    </div>
+                </article>
+
+                <article class="tarjeta app-caso">
+                    <div class="contenido-tarjeta">
+                        <span class="badge badge-media">Urgencia media</span>
+                        <h3>Gato extraviado</h3>
+                        <p>Ubicación: Parque central.</p>
+                        <p>Estado: En proceso de rescate.</p>
+                        <a href="rescates.html" class="btn btn-primario">
+                            Ver detalles
+                        </a>
+                    </div>
+                </article>
+
+                <article class="tarjeta app-caso">
+                    <div class="contenido-tarjeta">
+                        <span class="badge badge-baja">Urgencia baja</span>
+                        <h3>Cachorro rescatado</h3>
+                        <p>Ubicación: Sector residencial.</p>
+                        <p>Estado: Disponible para adopción.</p>
+                        <a href="rescates.html" class="btn btn-primario">
+                            Ver detalles
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="app-footer">
+        <p>Sistema de Control de Rescates y Adopciones Animales</p>
+        <p>Universidad Técnica de Manabí</p>
+    </footer>
+
+</body>
+</html>
