@@ -147,3 +147,58 @@ Universidad Técnica de Manabí
 
 Carrera de Tecnología de la Información.
 
+
+## Implementación de Diseño Adaptable y Layout
+
+### Descripción
+
+Se integró la biblioteca de componentes del Design System
+en tres páginas estructurales del Sistema de Control de
+Rescates y Adopciones Animales.
+
+### Páginas implementadas
+
+- dashboard.html: Panel de control con estadísticas y rescates recientes.
+- reportar.html: Formulario para reportar animales que necesitan ayuda.
+- rescates.html: Listado de rescates con búsqueda y filtros de urgencia.
+
+### Tecnologías utilizadas
+
+- HTML5.
+- CSS3.
+- Flexbox.
+- CSS Grid.
+- Media Queries.
+- JavaScript.
+- Git y GitHub.
+
+### Diseño adaptable
+
+| Dispositivo | Resolución | Distribución de tarjetas |
+|-------------|------------|--------------------------|
+| Computadora | Mayor a 1024 px | 3 columnas |
+| Tablet | Entre 601 y 1024 px | 2 columnas |
+| Celular | Hasta 600 px | 1 columna |
+
+### Componentes reutilizados
+
+- Botones primarios, secundarios y de peligro.
+- Campos de entrada y listas desplegables.
+- Tarjetas informativas.
+- Etiquetas de niveles de urgencia.
+- Colores corporativos.
+
+### Rama de desarrollo
+
+feature/responsive-layout
+
+### Ejecución del proyecto
+
+Abrir el archivo dashboard.html en un navegador web.
+También se puede utilizar la extensión Live Server
+de Visual Studio Code.
+
+### Alcance
+
+El sistema utiliza datos de demostración.
+No requiere una conexión a una base de datos.
