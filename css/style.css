@@ -389,3 +389,436 @@ body {
         transform: none;
     }
 }
+
+
+/* =========================================
+   ACTIVIDAD: DISEÑO ADAPTABLE Y LAYOUT
+   Sistema de Rescates y Adopciones Animales
+   ========================================= */
+
+/* Variables del layout */
+
+:root {
+    --app-verde: #247A55;
+    --app-verde-oscuro: #195C40;
+    --app-fondo: #F3F6F5;
+    --app-blanco: #FFFFFF;
+    --app-texto: #20352C;
+    --app-texto-secundario: #64748B;
+    --app-borde: #DDE5E0;
+    --app-radio: 12px;
+    --app-espacio: 24px;
+}
+
+/* Estructura general */
+
+.app-body,
+.app-body * {
+    box-sizing: border-box;
+}
+
+.app-body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--app-fondo);
+    color: var(--app-texto);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-body a.btn {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Encabezado con Flexbox */
+
+.app-header {
+    background: var(--app-verde);
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.app-logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.app-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.app-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+.app-nav a:hover,
+.app-nav a.activo {
+    background: var(--app-verde-oscuro);
+}
+
+/* Contenedor principal */
+
+.app-container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    flex: 1;
+}
+
+/* Encabezado de cada página */
+
+.app-bienvenida {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.app-bienvenida h1 {
+    font-size: 32px;
+    margin: 0 0 10px;
+}
+
+.app-bienvenida p {
+    color: var(--app-texto-secundario);
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Estadísticas del Dashboard con CSS Grid */
+
+.app-estadisticas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--app-espacio);
+    margin-bottom: 35px;
+}
+
+.app-estadistica {
+    background: var(--app-blanco);
+    border: 1px solid var(--app-borde);
+    border-left: 5px solid var(--app-verde);
+    border-radius: var(--app-radio);
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.app-estadistica span {
+    font-size: 15px;
+    color: var(--app-texto-secundario);
+}
+
+.app-estadistica h2 {
+    font-size: 38px;
+    color: var(--app-verde);
+    margin: 12px 0;
+}
+
+.app-estadistica p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--app-texto-secundario);
+}
+
+/* Secciones */
+
+.app-seccion {
+    margin-bottom: 30px;
+}
+
+.app-seccion h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Distribución de tarjetas con CSS Grid */
+
+.app-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--app-espacio);
+    align-items: stretch;
+}
+
+.app-caso {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    margin: 0;
+    background: var(--app-blanco);
+    border: 1px solid var(--app-borde);
+    border-radius: var(--app-radio);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+}
+
+.app-caso:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.10);
+}
+
+.app-caso .contenido-tarjeta {
+    width: 100%;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.app-caso h3 {
+    margin: 15px 0;
+    font-size: 21px;
+    color: var(--app-verde);
+}
+
+.app-caso p {
+    margin: 0 0 12px;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.app-caso .btn {
+    margin-top: auto;
+}
+
+/* Formulario de reportes */
+
+.app-formulario {
+    background: var(--app-blanco);
+    border: 1px solid var(--app-borde);
+    border-radius: var(--app-radio);
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.app-formulario h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.app-formulario > p {
+    color: var(--app-texto-secundario);
+    margin-bottom: 25px;
+}
+
+/* Formulario de dos columnas con Grid */
+
+.app-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.app-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    margin: 0;
+}
+
+.app-campo label {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--app-texto);
+}
+
+.app-campo .campo {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 12px;
+    font: inherit;
+    font-size: 14px;
+    border: 1px solid #CBD5D1;
+    border-radius: 7px;
+    background: #FFFFFF;
+    color: var(--app-texto);
+}
+
+.app-campo .campo:focus {
+    outline: 2px solid var(--app-verde);
+    outline-offset: 2px;
+}
+
+.app-campo textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.app-campo-completo {
+    grid-column: 1 / -1;
+}
+
+/* Botones del formulario con Flexbox */
+
+.app-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+/* Buscador y filtros */
+
+.app-filtros {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 20px;
+    background: var(--app-blanco);
+    padding: 22px;
+    border: 1px solid var(--app-borde);
+    border-radius: var(--app-radio);
+    margin-bottom: 25px;
+}
+
+#sin-resultados {
+    text-align: center;
+    color: var(--app-texto-secundario);
+    padding: 25px;
+}
+
+/* Pie de página */
+
+.app-footer {
+    background: var(--app-verde);
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 25px;
+}
+
+.app-footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* =========================================
+   MEDIA QUERIES - TABLETS
+   Pantallas de hasta 1024px
+   ========================================= */
+
+@media screen and (max-width: 1024px) {
+
+    .app-estadisticas,
+    .app-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .app-container {
+        padding: 25px 20px;
+    }
+
+    .app-header {
+        padding: 18px 25px;
+    }
+
+    .app-bienvenida h1 {
+        font-size: 28px;
+    }
+
+    .app-formulario {
+        padding: 25px;
+    }
+}
+
+/* =========================================
+   MEDIA QUERIES - CELULARES
+   Pantallas de hasta 600px
+   ========================================= */
+
+@media screen and (max-width: 600px) {
+
+    .app-header {
+        flex-direction: column;
+        align-items: center;
+        padding: 18px 12px;
+    }
+
+    .app-logo {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .app-nav {
+        width: 100%;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .app-nav a {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    .app-container {
+        padding: 20px 15px;
+    }
+
+    .app-bienvenida {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .app-bienvenida h1 {
+        font-size: 25px;
+    }
+
+    .app-bienvenida .btn {
+        width: 100%;
+    }
+
+    .app-estadisticas,
+    .app-grid,
+    .app-form-grid,
+    .app-filtros {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .app-estadistica {
+        padding: 20px;
+    }
+
+    .app-formulario {
+        padding: 18px;
+    }
+
+    .app-filtros {
+        padding: 15px;
+    }
+
+    .app-acciones {
+        flex-direction: column;
+    }
+
+    .app-acciones .btn,
+    .app-caso .btn {
+        width: 100%;
+    }
+
+    .app-footer p {
+        font-size: 12px;
+    }
+}
